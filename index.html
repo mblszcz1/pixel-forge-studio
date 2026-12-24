@@ -28,8 +28,15 @@
     <!-- Nagłówek strony internetowej -->
     <header class="site-header">
 
-        <a href="http://localhost:2368/" class="back-button">
-            ← Powrót do strony głównej
+        <!-- Przycisk powrotu do strony głównej Ghost CMS -->
+        <a href="http://localhost:2368/"
+           class="back-button"
+           aria-label="Powrót do strony głównej"
+           title="Powrót do strony głównej">
+
+            <span class="back-arrow" aria-hidden="true">&#8592;</span>
+            <span class="back-text">Powrót do strony głównej</span>
+
         </a>
 
         <!-- Główny nagłówek strony -->
@@ -53,6 +60,22 @@
 
     <!-- Główna zawartość strony internetowej -->
     <main>
+        <!-- Sekcja aktualności pobieranych z Ghost CMS -->
+        <section class="aktualnosci" aria-labelledby="aktualnosci-tytul">
+
+            <h2 id="aktualnosci-tytul">Najnowsze aktualności</h2>
+
+            <p>
+                Poznaj najnowsze informacje ze świata programowania,
+                technologii i tworzenia gier komputerowych.
+            </p>
+
+            <!-- Kontener dynamicznie uzupełniany przez JavaScript -->
+            <div id="aktualnosci-lista" aria-live="polite">
+                Trwa ładowanie artykułów...
+            </div>
+
+        </section>
 
         <!-- Sekcja powitalna przedstawiająca studio -->
         <section class="hero">
@@ -253,6 +276,9 @@
         <p>Projekt edukacyjny</p>
 
     </footer>
+
+    <!-- Podłączenie skryptu integrującego stronę z Ghost CMS -->
+    <script src="script.js"></script>
 
 </body>
 <!-- Koniec widocznej zawartości strony -->
