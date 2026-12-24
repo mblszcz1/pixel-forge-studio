@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#14152e"/>
+  <circle cx="320" cy="190" r="100" fill="#7766bb"/>
+  <ellipse cx="320" cy="190" rx="180" ry="35"
+           fill="none" stroke="#c4b5fd" stroke-width="10"/>
+  <circle cx="100" cy="100" r="4" fill="white"/>
+  <circle cx="530" cy="140" r="5" fill="white"/>
+  <text x="320" y="50" text-anchor="middle"
+        fill="white" font-size="32" font-family="Arial">
+    COSMIC JOURNEY
+  </text>
+</svg>

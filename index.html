@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<!-- Określenie języka strony jako polski -->
+<html lang="pl">
+
+<head>
+    <!-- Ustawienie kodowania znaków, w tym polskich liter -->
+    <meta charset="UTF-8">
+
+    <!-- Dostosowanie strony do ekranów urządzeń mobilnych -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- Opis strony wykorzystywany przez wyszukiwarki internetowe -->
+    <meta name="description"
+          content="Pixel Forge Studio - niezależne studio gier komputerowych.">
+
+    <!-- Tytuł wyświetlany na karcie przeglądarki -->
+    <title>Pixel Forge Studio</title>
+
+    <!-- Połączenie dokumentu HTML z zewnętrznym arkuszem stylów CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Początek widocznej zawartości strony -->
+<body>
+
+    <!-- Nagłówek strony internetowej -->
+    <header class="site-header">
+
+        <!-- Główny nagłówek strony -->
+        <h1>Pixel Forge Studio</h1>
+
+        <!-- Menu nawigacyjne strony -->
+        <!-- Atrybut aria-label poprawia dostępność nawigacji -->
+        <nav aria-label="Nawigacja główna">
+
+            <!-- Odnośnik do strony głównej -->
+            <a href="index.html">Strona główna</a>
+
+            <!-- Odnośnik do sekcji z grami -->
+            <a href="#gry">Nasze gry</a>
+
+            <!-- Odnośnik do sekcji kontaktowej -->
+            <a href="#kontakt">Kontakt</a>
+
+        </nav>
+    </header>
+
+    <!-- Główna zawartość strony internetowej -->
+    <main>
+
+        <!-- Sekcja powitalna przedstawiająca studio -->
+        <section class="hero">
+
+            <!-- Nagłówek sekcji powitalnej -->
+            <h2>Tworzymy nowe światy</h2>
+
+            <!-- Krótki opis działalności studia -->
+            <p>
+                Jesteśmy niezależnym studiem tworzącym
+                wyjątkowe gry komputerowe.
+            </p>
+
+        </section>
+
+        <!-- Sekcja prezentująca gry komputerowe -->
+        <!-- Identyfikator id umożliwia przejście do sekcji z menu -->
+        <!-- aria-labelledby wskazuje nagłówek opisujący sekcję -->
+        <section id="gry" class="games-section"
+                 aria-labelledby="games-heading">
+
+            <!-- Nagłówek sekcji z grami -->
+            <h2 id="games-heading">Nasze gry</h2>
+
+            <!-- Kontener przeznaczony do rozmieszczenia kart w siatce CSS -->
+            <div class="cards-grid">
+
+                <!-- Karta pierwszej gry -->
+                <article class="card">
+
+                    <!-- Nazwa gry -->
+                    <h3>Shadow Realm</h3>
+
+                    <!-- Kontener zawierający obraz i jego podpis -->
+                    <figure>
+
+                        <!-- Obraz gry w formacie SVG -->
+                        <!-- Atrybut alt zawiera alternatywny opis obrazu -->
+                        <img src="images/shadow.svg"
+                             alt="Mroczne góry na tle fioletowego księżyca">
+
+                        <!-- Podpis obrazu określający gatunek gry -->
+                        <figcaption>
+                            Dark fantasy RPG
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- Opis fabuły i charakterystyki gry -->
+                    <p>
+                        Odkryj tajemnicze królestwo,
+                        pokonuj potwory i poznawaj
+                        sekrety zapomnianego świata.
+                    </p>
+
+                    <!-- Odnośnik do kontaktu stylizowany jako przycisk -->
+                    <a class="button" href="#kontakt">
+                        Zapytaj o Shadow Realm
+                    </a>
+
+                </article>
+
+                <!-- Karta drugiej gry -->
+                <article class="card">
+
+                    <!-- Nazwa gry -->
+                    <h3>Neon City</h3>
+
+                    <!-- Obraz gry wraz z podpisem -->
+                    <figure>
+
+                        <img src="images/neon.svg"
+                             alt="Futurystyczne miasto z neonowymi budynkami">
+
+                        <!-- Gatunek gry -->
+                        <figcaption>
+                            Cyberpunk
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- Opis gry -->
+                    <p>
+                        Przemierzaj futurystyczne miasto,
+                        rozwiązuj zagadki i odkrywaj
+                        tajemnice wielkich korporacji.
+                    </p>
+
+                    <!-- Odnośnik do sekcji kontaktowej -->
+                    <a class="button" href="#kontakt">
+                        Zapytaj o Neon City
+                    </a>
+
+                </article>
+
+                <!-- Karta trzeciej gry -->
+                <article class="card">
+
+                    <!-- Nazwa gry -->
+                    <h3>Lost Island</h3>
+
+                    <!-- Obraz gry wraz z podpisem -->
+                    <figure>
+
+                        <img src="images/island.svg"
+                             alt="Tropikalna wyspa otoczona niebieskim oceanem">
+
+                        <!-- Gatunek gry -->
+                        <figcaption>
+                            Survival Adventure
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- Opis gry -->
+                    <p>
+                        Przetrwaj na opuszczonej wyspie,
+                        zdobywaj zasoby i buduj
+                        własne schronienie.
+                    </p>
+
+                    <!-- Odnośnik do sekcji kontaktowej -->
+                    <a class="button" href="#kontakt">
+                        Zapytaj o Lost Island
+                    </a>
+
+                </article>
+
+                <!-- Karta czwartej gry -->
+                <article class="card">
+
+                    <!-- Nazwa gry -->
+                    <h3>Cosmic Journey</h3>
+
+                    <!-- Obraz gry wraz z podpisem -->
+                    <figure>
+
+                        <img src="images/cosmic.svg"
+                             alt="Fioletowa planeta z pierścieniami w kosmosie">
+
+                        <!-- Gatunek gry -->
+                        <figcaption>
+                            Science Fiction
+                        </figcaption>
+
+                    </figure>
+
+                    <!-- Opis gry -->
+                    <p>
+                        Podróżuj między planetami,
+                        odkrywaj nowe cywilizacje
+                        i eksploruj wszechświat.
+                    </p>
+
+                    <!-- Odnośnik do sekcji kontaktowej -->
+                    <a class="button" href="#kontakt">
+                        Zapytaj o Cosmic Journey
+                    </a>
+
+                </article>
+
+            </div>
+            <!-- Koniec kontenera z kartami gier -->
+
+        </section>
+        <!-- Koniec sekcji prezentującej gry -->
+
+        <!-- Sekcja kontaktowa -->
+        <section id="kontakt" class="contact-section">
+
+            <!-- Nagłówek sekcji kontaktowej -->
+            <h2>Kontakt</h2>
+
+            <!-- Tekst zachęcający użytkownika do kontaktu -->
+            <p>
+                Chcesz dowiedzieć się więcej o naszych projektach?
+                Skontaktuj się z naszym studiem.
+            </p>
+
+            <!-- Odnośnik mailto otwierający program pocztowy -->
+            <a href="mailto:kontakt@example.com">
+                kontakt@example.com
+            </a>
+
+        </section>
+
+    </main>
+    <!-- Koniec głównej zawartości strony -->
+
+    <!-- Stopka strony internetowej -->
+    <footer class="site-footer">
+
+        <!-- Informacja o prawach autorskich -->
+        <!-- Encja &copy; wyświetla symbol praw autorskich -->
+        <p>&copy; 2026 Pixel Forge Studio</p>
+
+        <!-- Informacja o edukacyjnym charakterze strony -->
+        <p>Projekt edukacyjny</p>
+
+    </footer>
+
+</body>
+<!-- Koniec widocznej zawartości strony -->
+
+</html>
+<!-- Koniec dokumentu HTML -->

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#102238"/>
+  <path d="M40 360V130H150V360 M180 360V90H300V360
+           M340 360V150H450V360 M480 360V70H600V360"
+        fill="#25476b" stroke="#38bdf8" stroke-width="4"/>
+  <text x="320" y="50" text-anchor="middle"
+        fill="white" font-size="32" font-family="Arial">
+    NEON CITY
+  </text>
+</svg>

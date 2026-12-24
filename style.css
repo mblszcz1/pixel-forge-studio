@@ -1,0 +1,641 @@
+/* ==========================================
+   1. ZMIENNE KOLORYSTYCZNE - MOTYW JASNY
+   ========================================== */
+
+/* :root oznacza główny element dokumentu HTML.
+   Zdefiniowane tutaj zmienne są dostępne w całym arkuszu CSS. */
+
+:root {
+
+    /* Informacja dla przeglądarki o jasnym motywie strony */
+    color-scheme: light;
+
+    /* Kolor tła całej strony */
+    --background: #f1f5f9;
+
+    /* Kolor tła kart, nagłówka i stopki */
+    --surface: #ffffff;
+
+    /* Podstawowy kolor tekstu */
+    --text: #1e293b;
+
+    /* Kolor tekstu drugorzędnego, np. opisów */
+    --muted: #475569;
+
+    /* Kolor wyróżniający przyciski i odnośniki */
+    --accent: #6d28d9;
+
+    /* Kolor tekstu na przyciskach */
+    --button-text: #ffffff;
+
+    /* Kolor obramowania elementów */
+    --border: #cbd5e1;
+
+    /* Kolor półprzezroczystego cienia */
+    --shadow: rgba(15, 23, 42, 0.12);
+}
+
+
+/* ==========================================
+   2. AUTOMATYCZNY MOTYW CIEMNY
+   ========================================== */
+
+/* Media query sprawdza, czy użytkownik korzysta
+   z ciemnego motywu systemowego.
+
+   Jeżeli tak, zmienne kolorystyczne zostają
+   zastąpione wartościami dla motywu ciemnego. */
+
+@media (prefers-color-scheme: dark) {
+
+    :root {
+
+        /* Informacja dla przeglądarki o ciemnym motywie */
+        color-scheme: dark;
+
+        /* Ciemne tło strony */
+        --background: #0f172a;
+
+        /* Ciemne tło kart, nagłówka i stopki */
+        --surface: #1e293b;
+
+        /* Jasny kolor podstawowego tekstu */
+        --text: #f8fafc;
+
+        /* Kolor tekstu drugorzędnego */
+        --muted: #cbd5e1;
+
+        /* Jasnofioletowy kolor wyróżniający */
+        --accent: #c4b5fd;
+
+        /* Kolor tekstu na przyciskach */
+        --button-text: #1e1b4b;
+
+        /* Kolor obramowania */
+        --border: #475569;
+
+        /* Cień dostosowany do ciemnego motywu */
+        --shadow: rgba(0, 0, 0, 0.3);
+    }
+}
+
+
+/* ==========================================
+   3. USTAWIENIA OGÓLNE
+   ========================================== */
+
+/* Selektor * wybiera wszystkie elementy HTML */
+
+* {
+
+    /* Padding i obramowanie są uwzględniane
+       w określonej szerokości i wysokości elementu */
+    box-sizing: border-box;
+}
+
+
+/* Ustawienia całej widocznej zawartości strony */
+
+body {
+
+    /* Usunięcie domyślnego marginesu przeglądarki */
+    margin: 0;
+
+    /* Ustawienie kroju pisma i czcionek zapasowych */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Odstęp pomiędzy liniami tekstu */
+    line-height: 1.6;
+
+    /* Pobranie koloru tła ze zmiennej CSS */
+    background-color: var(--background);
+
+    /* Pobranie podstawowego koloru tekstu */
+    color: var(--text);
+
+    /* Umożliwienie łamania bardzo długich wyrazów,
+       aby nie wychodziły poza kontener */
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   4. RESPONSYWNA TYPOGRAFIA
+   ========================================== */
+
+/* Funkcja clamp() umożliwia płynną zmianę rozmiaru tekstu.
+
+   Przyjmuje trzy wartości:
+   - minimalny rozmiar,
+   - preferowany rozmiar zależny od szerokości ekranu,
+   - maksymalny rozmiar.
+
+   rem - jednostka zależna od głównego rozmiaru czcionki.
+   vw - jednostka zależna od szerokości okna przeglądarki.
+*/
+
+
+/* Główny nagłówek strony */
+
+h1 {
+
+    /* Rozmiar czcionki od 1.6rem do 2.8rem */
+    font-size: clamp(1.6rem, 3vw, 2.8rem);
+
+    /* Wysokość linii nagłówka */
+    line-height: 1.2;
+}
+
+
+/* Nagłówki poszczególnych sekcji */
+
+h2 {
+
+    /* Responsywny rozmiar nagłówka drugiego poziomu */
+    font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+
+    line-height: 1.3;
+}
+
+
+/* Nagłówki kart gier */
+
+h3 {
+
+    /* Responsywny rozmiar nagłówka trzeciego poziomu */
+    font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+
+    line-height: 1.3;
+}
+
+
+/* Domyślny kolor wszystkich odnośników */
+
+a {
+    color: var(--accent);
+}
+
+
+/* ==========================================
+   5. NAGŁÓWEK I NAWIGACJA
+   ========================================== */
+
+/* Stylizacja głównego nagłówka strony */
+
+.site-header {
+
+    /* Kolor tła nagłówka */
+    background-color: var(--surface);
+
+    /* Dolne obramowanie o grubości 1 piksela */
+    border-bottom: 1px solid var(--border);
+
+    /* Odstępy wewnętrzne:
+       1.5rem góra i dół, 1rem lewa i prawa strona */
+    padding: 1.5rem 1rem;
+
+    /* Wyśrodkowanie tekstu */
+    text-align: center;
+}
+
+
+/* Stylizacja nagłówka h1 znajdującego się w site-header */
+
+.site-header h1 {
+
+    /* Usunięcie marginesów poza dolnym marginesem 1rem */
+    margin: 0 0 1rem;
+}
+
+
+/* Menu nawigacyjne wykorzystujące Flexbox */
+
+nav {
+
+    /* Włączenie mechanizmu Flexbox */
+    display: flex;
+
+    /* Wyśrodkowanie elementów w poziomie */
+    justify-content: center;
+
+    /* Przenoszenie elementów do kolejnego wiersza,
+       jeżeli nie mieszczą się na ekranie */
+    flex-wrap: wrap;
+
+    /* Odstęp pomiędzy odnośnikami */
+    gap: 1rem;
+}
+
+
+/* Stylizacja odnośników znajdujących się w nawigacji */
+
+nav a {
+
+    /* Usunięcie domyślnego podkreślenia odnośników */
+    text-decoration: none;
+
+    /* Pogrubienie tekstu */
+    font-weight: bold;
+
+    /* Płynna zmiana przezroczystości w czasie 0.2 sekundy */
+    transition: opacity 0.2s ease;
+}
+
+
+/* Pseudoklasa :hover działa po najechaniu kursorem */
+
+nav a:hover {
+
+    /* Zmniejszenie widoczności odnośnika do 70% */
+    opacity: 0.7;
+}
+
+
+/* ==========================================
+   6. GŁÓWNA CZĘŚĆ STRONY
+   ========================================== */
+
+/* Kontener głównej zawartości strony */
+
+main {
+
+    /* Zajęcie całej dostępnej szerokości */
+    width: 100%;
+
+    /* Ograniczenie maksymalnej szerokości strony */
+    max-width: 1440px;
+
+    /* Automatyczne marginesy po lewej i prawej stronie,
+       dzięki którym kontener jest wyśrodkowany */
+    margin-inline: auto;
+
+    /* Odstęp wewnętrzny kontenera */
+    padding: 1rem;
+}
+
+
+/* Sekcja powitalna strony */
+
+.hero {
+
+    /* Odstępy wewnętrzne:
+       2rem góra i dół, 0 po bokach */
+    padding: 2rem 0;
+
+    /* Wyśrodkowanie tekstu */
+    text-align: center;
+}
+
+
+/* Kolor tekstu opisowego w sekcji powitalnej */
+
+.hero p {
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   7. RESPONSYWNA SIATKA CSS GRID
+   ========================================== */
+
+/* Kontener odpowiedzialny za rozmieszczenie kart gier */
+
+.cards-grid {
+
+    /* Włączenie mechanizmu CSS Grid */
+    display: grid;
+
+    /* Automatyczne dopasowanie liczby kolumn.
+
+       repeat() - powtarza definicję kolumn.
+       auto-fit - dopasowuje liczbę kolumn do dostępnego miejsca.
+       minmax() - określa minimalną i maksymalną szerokość.
+       280px - minimalna szerokość kolumny.
+       1fr - proporcjonalna część dostępnej przestrzeni.
+
+       Dzięki temu liczba kolumn zmienia się automatycznie
+       w zależności od szerokości ekranu. */
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    /* Odstęp pomiędzy kartami */
+    gap: 1.5rem;
+}
+
+
+/* ==========================================
+   8. KARTY GIER - FLEXBOX
+   ========================================== */
+
+/* Stylizacja pojedynczej karty gry */
+
+.card {
+
+    /* Włączenie Flexboxa wewnątrz karty */
+    display: flex;
+
+    /* Rozmieszczenie elementów w pionie */
+    flex-direction: column;
+
+    /* Odstęp pomiędzy elementami karty */
+    gap: 0.75rem;
+
+    /* Umożliwienie zmniejszania szerokości karty
+       bez wymuszania jej przez zawartość */
+    min-width: 0;
+
+    /* Odstęp wewnętrzny karty */
+    padding: 1rem;
+
+    /* Kolor tła karty */
+    background-color: var(--surface);
+
+    /* Obramowanie karty */
+    border: 1px solid var(--border);
+
+    /* Zaokrąglenie narożników */
+    border-radius: 12px;
+
+    /* Dodanie cienia pod kartą.
+
+       0 - przesunięcie poziome.
+       4px - przesunięcie pionowe.
+       12px - stopień rozmycia cienia. */
+
+    box-shadow: 0 4px 12px var(--shadow);
+
+    /* Płynna animacja zmiany położenia karty */
+    transition: transform 0.25s ease;
+}
+
+
+/* Efekt aktywacji karty.
+
+   :hover - najechanie kursorem na kartę.
+   :focus-within - uzyskanie fokusu przez element wewnątrz karty,
+   np. podczas nawigowania za pomocą klawiatury. */
+
+.card:hover,
+.card:focus-within {
+
+    /* Przesunięcie karty o 4 piksele do góry */
+    transform: translateY(-4px);
+}
+
+
+/* Usunięcie domyślnych marginesów
+   nagłówków i akapitów wewnątrz kart */
+
+.card h3,
+.card p {
+    margin: 0;
+}
+
+
+/* Usunięcie domyślnego marginesu elementu figure */
+
+.card figure {
+    margin: 0;
+}
+
+
+/* ==========================================
+   9. OBRAZY I PODPISY W KARTACH
+   ========================================== */
+
+.card img {
+
+    /* Wyświetlanie obrazu jako elementu blokowego */
+    display: block;
+
+    /* Dopasowanie szerokości obrazu do szerokości karty */
+    width: 100%;
+
+    /* Automatyczne ustalanie wysokości */
+    height: auto;
+
+    /* Ustawienie proporcji obrazu na 16:9 */
+    aspect-ratio: 16 / 9;
+
+    /* Wypełnienie dostępnego obszaru przez obraz
+       z zachowaniem jego naturalnych proporcji.
+       Nadmiar obrazu może zostać przycięty. */
+
+    object-fit: cover;
+
+    /* Zaokrąglenie narożników obrazu */
+    border-radius: 8px;
+}
+
+
+/* Stylizacja podpisu znajdującego się pod obrazem */
+
+.card figcaption {
+
+    /* Odstęp od górnej krawędzi podpisu */
+    margin-top: 0.5rem;
+
+    /* Kolor tekstu drugorzędnego */
+    color: var(--muted);
+
+    /* Zmniejszenie rozmiaru czcionki podpisu */
+    font-size: 0.9rem;
+}
+
+
+/* Kolor tekstu opisującego grę */
+
+.card p {
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   10. ELEMENTY INTERAKTYWNE - PRZYCISKI
+   ========================================== */
+
+/* Stylizacja odnośników posiadających klasę button */
+
+.button {
+
+    /* Wyświetlenie odnośnika jako elementu blokowego */
+    display: block;
+
+    /* Wykorzystanie wolnej przestrzeni nad przyciskiem,
+       aby przyciski znajdowały się na dole kart,
+       niezależnie od długości opisów gier */
+
+    margin-top: auto;
+
+    /* Odstęp wewnętrzny przycisku */
+    padding: 0.75rem;
+
+    /* Kolor tła przycisku */
+    background-color: var(--accent);
+
+    /* Kolor tekstu przycisku */
+    color: var(--button-text);
+
+    /* Usunięcie podkreślenia odnośnika */
+    text-decoration: none;
+
+    /* Wyśrodkowanie tekstu przycisku */
+    text-align: center;
+
+    /* Pogrubienie tekstu */
+    font-weight: bold;
+
+    /* Zaokrąglenie narożników przycisku */
+    border-radius: 8px;
+
+    /* Płynna animacja zmiany rozmiaru
+       oraz przezroczystości przycisku */
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+/* Efekt najechania kursorem lub uzyskania widocznego fokusu,
+   np. podczas nawigowania klawiaturą */
+
+.button:hover,
+.button:focus-visible {
+
+    /* Powiększenie przycisku o 2% */
+    transform: scale(1.02);
+
+    /* Zmniejszenie widoczności przycisku do 90% */
+    opacity: 0.9;
+}
+
+
+/* ==========================================
+   11. DOSTĘPNOŚĆ - NAWIGACJA KLAWIATURĄ
+   ========================================== */
+
+/* Pseudoklasa :focus-visible wyróżnia aktywny odnośnik,
+   gdy przeglądarka uzna, że wskaźnik fokusu jest potrzebny,
+   np. podczas korzystania z klawisza Tab. */
+
+a:focus-visible {
+
+    /* Dodanie widocznego obrysu o grubości 3 pikseli */
+    outline: 3px solid var(--accent);
+
+    /* Odsunięcie obrysu od krawędzi elementu */
+    outline-offset: 4px;
+}
+
+
+/* ==========================================
+   12. SEKCJA KONTAKTOWA
+   ========================================== */
+
+.contact-section {
+
+    /* Odstęp od poprzedniej sekcji */
+    margin-top: 3rem;
+
+    /* Odstępy wewnętrzne sekcji kontaktowej */
+    padding: 2rem 1rem;
+
+    /* Wyśrodkowanie zawartości */
+    text-align: center;
+}
+
+
+/* ==========================================
+   13. STOPKA STRONY
+   ========================================== */
+
+.site-footer {
+
+    /* Odstępy wewnętrzne stopki */
+    padding: 1.5rem 1rem;
+
+    /* Wyśrodkowanie tekstu */
+    text-align: center;
+
+    /* Kolor tła stopki */
+    background-color: var(--surface);
+
+    /* Górne obramowanie oddzielające stopkę od strony */
+    border-top: 1px solid var(--border);
+
+    /* Kolor tekstu stopki */
+    color: var(--muted);
+}
+
+
+/* Stylizacja akapitów znajdujących się w stopce */
+
+.site-footer p {
+
+    /* Niewielkie marginesy pionowe pomiędzy akapitami */
+    margin: 0.25rem 0;
+}
+
+
+/* ==========================================
+   14. RESPONSYWNOŚĆ - BARDZO MAŁE EKRANY
+   ========================================== */
+
+/* Media query uruchamia poniższe reguły,
+   gdy szerokość okna przeglądarki wynosi
+   maksymalnie 320 pikseli. */
+
+@media (max-width: 320px) {
+
+    .cards-grid {
+
+        /* Wyświetlenie kart w jednej kolumnie.
+
+           Minimalna szerokość kolumny wynosi 0,
+           dzięki czemu może się ona zmniejszać
+           bez powodowania poziomego przewijania. */
+
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+/* ==========================================
+   15. DOSTĘPNOŚĆ - OGRANICZENIE ANIMACJI
+   ========================================== */
+
+/* Media query sprawdza, czy użytkownik w ustawieniach
+   systemowych wybrał ograniczenie animacji.
+
+   Rozwiązanie poprawia dostępność strony dla osób
+   wrażliwych na ruch i efekty animowane. */
+
+@media (prefers-reduced-motion: reduce) {
+
+    /* Wybranie wszystkich elementów oraz pseudoelementów */
+
+    *,
+    *::before,
+    *::after {
+
+        /* Wyłączenie płynnych przejść */
+        transition: none;
+    }
+
+
+    /* Wyłączenie efektów przesuwania i powiększania
+       kart oraz przycisków */
+
+    .card:hover,
+    .card:focus-within,
+    .button:hover,
+    .button:focus-visible {
+
+        /* Usunięcie transformacji elementów */
+        transform: none;
+    }
+}
+
+/* KONIEC ARKUSZA STYLÓW CSS */

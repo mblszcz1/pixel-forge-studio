@@ -1,0 +1,15 @@
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Konfiguracja edytorów
+.vscode/
+.zed/
+
+# Pliki tymczasowe
+*.tmp
+*.log
+
+# Dane poufne
+.env

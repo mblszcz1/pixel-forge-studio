@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#256b78"/>
+  <ellipse cx="320" cy="250" rx="240" ry="80" fill="#d9bd82"/>
+  <path d="M100 250 L240 90 L360 250Z
+           M260 250 L430 60 L560 250Z"
+        fill="#275b42"/>
+  <text x="320" y="50" text-anchor="middle"
+        fill="white" font-size="32" font-family="Arial">
+    LOST ISLAND
+  </text>
+</svg>
