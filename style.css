@@ -660,4 +660,53 @@ nav a[aria-current="page"] {
     text-decoration-thickness: 2px;
 }
 
+/* ==================================================
+   17. PRZYCISK POWROTU DO STRONY GŁÓWNEJ
+   ================================================== */
+
+/* Ustawienie nagłówka jako punktu odniesienia
+   dla pozycjonowania przycisku powrotu.
+
+   Dodatkowy odstęp zapobiega nakładaniu się
+   przycisku na tytuł strony. */
+
+header {
+    position: relative;
+    padding-top: 70px;
+}
+
+/* Umieszczenie przycisku w lewym górnym rogu
+   nagłówka oraz nadanie mu wyglądu zgodnego
+   z identyfikacją wizualną projektu. */
+
+.back-button {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #7c3aed;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+/* Zmiana koloru przycisku po najechaniu
+   kursorem myszy. */
+
+.back-button:hover {
+    background-color: #6d28d9;
+}
+
+/* Wyróżnienie przycisku podczas nawigacji
+   za pomocą klawiatury.
+
+   Poprawia dostępność strony internetowej. */
+
+.back-button:focus-visible {
+    outline: 3px solid #c4b5fd;
+    outline-offset: 3px;
+}
 /* KONIEC ARKUSZA STYLÓW CSS */
