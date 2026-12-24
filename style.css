@@ -638,4 +638,26 @@ a:focus-visible {
     }
 }
 
+/* ==========================================
+   16. WYRÓŻNIENIE AKTUALNEJ PODSTRONY
+   ========================================== */
+
+/* Selektor atrybutu aria-current="page" wybiera
+   odnośnik prowadzący do aktualnie otwartej podstrony.
+
+   Dzięki temu użytkownik wie, w której części
+   serwisu internetowego się znajduje. */
+
+nav a[aria-current="page"] {
+
+    /* Podkreślenie odnośnika aktualnej podstrony */
+    text-decoration: underline;
+
+    /* Odsunięcie podkreślenia od tekstu o 6 pikseli */
+    text-underline-offset: 6px;
+
+    /* Ustawienie grubości podkreślenia na 2 piksele */
+    text-decoration-thickness: 2px;
+}
+
 /* KONIEC ARKUSZA STYLÓW CSS */
