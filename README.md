@@ -71,15 +71,26 @@ do wykonania z powodu niedostępności serwera.
 
 ## Automatyczne wdrożenie CI/CD
 
-Planowana publikacja projektu za pomocą GitHub Pages
-z wykorzystaniem głównej gałęzi main.
+Projekt wykorzystuje GitHub Pages do automatycznego
+wdrażania strony internetowej.
 
-Po skonfigurowaniu wdrożenia aktualizacje przesłane
-poleceniem git push będą automatycznie publikowane.
+Konfiguracja wdrożenia:
+
+- Source: Deploy from a branch
+- Branch: main
+- Folder: / (root)
+- Protokół: HTTPS
+
+Każda aktualizacja przesłana do gałęzi main
+za pomocą polecenia git push uruchamia
+automatyczny proces publikacji strony.
 
 ## Wersja online
 
-Adres zostanie uzupełniony po uruchomieniu GitHub Pages.
+Strona internetowa jest publikowana za pomocą GitHub Pages.
+
+Adres witryny:
+https://mblszcz1.github.io/pixel-forge-studio/
 
 ## Licencja i przeznaczenie
 
