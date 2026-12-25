@@ -98,3 +98,54 @@ Projekt edukacyjny przygotowany na potrzeby
 zaliczenia zajęć laboratoryjnych.
 
 Pixel Forge Studio jest fikcyjnym studiem gier komputerowych.
+
+
+## Integracja z Ghost Content API
+
+Strona internetowa Pixel Forge Studio została zintegrowana
+z systemem zarządzania treścią Ghost CMS za pomocą Content API.
+
+### Wykorzystane technologie
+
+- JavaScript
+- Fetch API
+- Async/Await
+- JSON
+- DOM
+- Ghost Content API
+- Docker Compose
+- MySQL
+
+### Funkcjonalności integracji
+
+- Automatyczne pobieranie trzech najnowszych artykułów.
+- Dynamiczne generowanie kart aktualności.
+- Wyświetlanie tytułów, opisów i dat publikacji.
+- Formatowanie dat zgodnie z polskimi ustawieniami.
+- Przekierowanie do pełnej treści artykułów.
+- Obsługa błędów połączenia z API.
+- Responsywny układ kart aktualności.
+- Obsługa jasnego i ciemnego motywu strony.
+
+### Uruchomienie lokalne
+
+Ghost CMS działa pod adresem:
+
+http://localhost:2368
+
+Statyczna strona internetowa działa pod adresem:
+
+http://localhost:8000
+
+Do uruchomienia lokalnego serwera strony wykorzystano polecenie:
+
+    python -m http.server 8000
+
+### Ograniczenia środowiska
+
+Statyczna strona internetowa została opublikowana na GitHub Pages.
+Ghost CMS działa lokalnie w środowisku Docker.
+
+Pełna funkcjonalność integracji wymaga dostępu do uruchomionego
+serwera Ghost CMS. Publiczne udostępnienie aktualności wszystkim
+użytkownikom wymaga publicznie dostępnego API.
